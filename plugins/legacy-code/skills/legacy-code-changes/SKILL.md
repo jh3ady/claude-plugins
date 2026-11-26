@@ -1,6 +1,6 @@
 ---
 name: legacy-code-changes
-description:
+description: >-
   This skill should be used when working with existing untested code and applying Feathers' method for changing it safely: identifying where to make a change in unfamiliar code, breaking the change dilemma (you need tests to change safely, but the code resists testing), writing characterization tests to pin actual behaviour before touching it, finding seams and enabling points where you can alter behaviour without editing in that place, reasoning about how a change propagates through effect sketching, locating pinch points where many effects narrow to a small testable surface, and distinguishing sensing problems (you cannot observe what the code computes) from separation problems (you cannot get the code into a harness at all). Use it whenever the situation involves untested code that has to change, however it is phrased: "legacy code", "no tests around this", "afraid to change this", "where do I start with this change", "this code is too risky to touch", "I need to understand what this does before I change it", "edit and pray", or "I need to add a test before refactoring", even when Feathers is not named. For the catalogue of dependency-breaking techniques the algorithm's third step calls for, use the sibling skill `legacy-dependency-breaking`.
 ---
 
