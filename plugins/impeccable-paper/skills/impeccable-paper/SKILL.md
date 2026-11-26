@@ -1,6 +1,14 @@
 ---
 name: impeccable-paper
-description: This skill should be used whenever designing, critiquing, or refining anything inside Paper (paper.design) through the Paper MCP server, even when the user does not say "design": creating, redesigning, mocking up, auditing, polishing, laying out, colorizing, or typesetting artboards, frames, screens, components, or flows on the Paper canvas, asking for design variants or responsive versions, extracting design tokens, addressing review comments, exporting assets, or "make this better" on a Paper selection. Not for writing production frontend code nor for non-visual tasks.
+description: >-
+  This skill should be used whenever designing, critiquing, or refining
+  anything inside Paper (paper.design) through the Paper MCP server, even when
+  the user does not say "design": creating, redesigning, mocking up, auditing,
+  polishing, laying out, colorizing, or typesetting artboards, frames,
+  screens, components, or flows on the Paper canvas, asking for design
+  variants or responsive versions, extracting design tokens, addressing review
+  comments, exporting assets, or "make this better" on a Paper selection. Not
+  for writing production frontend code nor for non-visual tasks.
 user-invocable: true
 argument-hint: "[shape | craft | variants | adapt | critique | audit | polish | bolder | quieter | distill | layout | typeset | colorize | delight | clarify | extract | export] [target]"
 ---
