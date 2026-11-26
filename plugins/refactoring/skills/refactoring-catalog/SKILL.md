@@ -1,6 +1,6 @@
 ---
 name: refactoring-catalog
-description:
+description: >-
   This skill should be used when choosing the specific refactoring move to
   apply in a situation, however the need is expressed: "extract this",
   "inline this", "split this function", "replace this conditional",

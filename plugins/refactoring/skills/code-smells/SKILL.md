@@ -1,6 +1,6 @@
 ---
 name: code-smells
-description:
+description: >-
   This skill should be used when a piece of code has a structural problem
   and you need to name what is wrong and which refactoring fixes it,
   recognising the bad smells catalogued by Beck and Fowler (Refactoring,

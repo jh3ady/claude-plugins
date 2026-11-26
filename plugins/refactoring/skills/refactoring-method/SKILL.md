@@ -1,6 +1,6 @@
 ---
 name: refactoring-method
-description:
+description: >-
   This skill should be used when improving the design of existing code without
   changing its observable behaviour, applying the two hats (adding function
   versus refactoring, never both at once), understanding why and when to refactor,
