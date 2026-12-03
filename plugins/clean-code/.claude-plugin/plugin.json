@@ -1,6 +1,6 @@
 {
   "name": "jh3ady-clean-code",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Clean code craftsmanship applied pragmatically: naming, small focused functions, intent-revealing comments, and disciplined error handling. Composable with your own conventions.",
   "author": {
     "name": "Jean-Denis VIDOT",
