@@ -78,6 +78,33 @@ that reads a file now is `load_config` or `read_config`, not `get_config`. Namin
 method `get_*` hides the cost the caller most needs to see, the same failure as a name whose
 comment is load-bearing.
 
+### One word per concept
+
+Pick one word for each abstract concept and keep it across the codebase. When `fetch_order`,
+`retrieve_invoice`, and `get_customer` all perform the same kind of operation, the reader
+has to check each one to learn whether the difference means something. The same goes for
+role nouns: `UserManager`, `OrderController`, and `InvoiceHandler` for three objects with
+the same responsibility force the same question.
+
+```python
+# Smell: three verbs, one operation
+def fetch_order(order_id): ...
+def retrieve_invoice(invoice_id): ...
+def get_customer(customer_id): ...
+
+# Fix: one verb per contract
+def find_order(order_id): ...
+def find_invoice(invoice_id): ...
+def find_customer(customer_id): ...
+```
+
+The converse holds too: do not reuse one word for two different concepts. If `add` means
+arithmetic sum in one place, a method that appends to a collection is `append` or `insert`,
+not `add`. Consistency here is what makes the outcome and cost verbs above trustworthy.
+
+Caution: different words are right when the contracts differ. `find_order` and `load_order`
+should not be unified for the sake of uniformity, because the difference carries meaning.
+
 ---
 
 ## Functions
