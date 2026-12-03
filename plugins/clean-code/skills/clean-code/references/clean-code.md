@@ -122,6 +122,29 @@ Caution: established patterns are legitimate exceptions. A command object in CQR
 codebase is named after its action by design. Accessors in languages whose idiom omits the
 verb (`order.total`, a Kotlin or C# property) are idiomatic, not a smell.
 
+### Do not encode the type in the name
+
+Names should say what a value means, not how it is stored. Type prefixes and suffixes
+(Hungarian notation such as `strName` or `iCount`, `user_list`, `price_dict`, `IUserRepository`
+in languages without that convention, `m_` member prefixes) duplicate what the type system
+and the editor already show, and they lie as soon as the type changes: `user_list` that
+becomes a set keeps its old name.
+
+```python
+# Smell
+user_list = repository.find_active_users()
+str_email = form["email"]
+
+# Fix
+active_users = repository.find_active_users()
+email = form["email"]
+```
+
+Caution: when the representation is the point, naming it is intent, not encoding. Two
+forms of the same value in one scope (`raw_payload` and `parsed_payload`, `amount_text`
+and `amount`) need distinct names, and units (`timeout_in_seconds`) are meaning, not type.
+Follow the language's own conventions: the `I` prefix for interfaces is idiomatic in C#.
+
 ---
 
 ## Functions

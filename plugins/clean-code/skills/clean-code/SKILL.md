@@ -16,6 +16,8 @@ its keep against the actual complexity of the code at hand.
   -> pick one word per concept and keep it across the codebase
 - **Naming grammar**: a class named after an action, a method named after a noun, or a vague role noun (`Manager`, `Helper`, `Utils`)
   -> nouns for classes, verbs for methods; a name that names no responsibility signals a class that has none
+- **Type encoding**: names repeat the type (`user_list`, `strName`, Hungarian notation)
+  -> name the meaning, not the storage; the type system already carries the type
 - **Functions**: a function mixes concerns, takes flag arguments that split its behavior, or buries its main path under deeply nested conditionals
   -> extract responsibilities so each function does one thing at one abstraction level; use guard clauses (early returns) to flatten entry validation
 - **Comments**: comments restate what the code already says, or dead code accumulates
@@ -42,6 +44,9 @@ Do not apply these heuristics as absolute rules:
 - Some classes are named after an action by design: CQRS commands and use case classes
   (`PlaceOrder`, `RegisterUser`). Verb-less accessors are idiomatic where the language
   favors properties (`order.total`).
+- Naming the representation is intent, not encoding, when two forms of one value share a
+  scope (`raw_payload`, `parsed_payload`). Follow language idiom: the `I` interface prefix
+  is idiomatic in C#.
 - Exceptions vs. error codes and null avoidance are language-dependent and contextual.
   Match the idiom of the language and the semantics of the operation.
 - Not every third-party integration warrants a wrapper. Reserve adapters for volatile,
