@@ -14,6 +14,8 @@ its keep against the actual complexity of the code at hand.
   -> use intent-revealing names that encode purpose, unit, and role; for methods, let the verb reveal outcome and cost (`find`/`get`, `load`/`read`/`fetch`)
 - **Naming consistency**: several words for one concept (`fetch`/`retrieve`/`get`), or one word for two concepts
   -> pick one word per concept and keep it across the codebase
+- **Naming grammar**: a class named after an action, a method named after a noun, or a vague role noun (`Manager`, `Helper`, `Utils`)
+  -> nouns for classes, verbs for methods; a name that names no responsibility signals a class that has none
 - **Functions**: a function mixes concerns, takes flag arguments that split its behavior, or buries its main path under deeply nested conditionals
   -> extract responsibilities so each function does one thing at one abstraction level; use guard clauses (early returns) to flatten entry validation
 - **Comments**: comments restate what the code already says, or dead code accumulates
@@ -37,6 +39,9 @@ Do not apply these heuristics as absolute rules:
   abbreviations (`url`, `id`, `ctx`), and well-scoped locals can be short without harm.
 - Different words are right when contracts differ: `find` and `load` should not be
   unified for the sake of uniformity, because the difference carries meaning.
+- Some classes are named after an action by design: CQRS commands and use case classes
+  (`PlaceOrder`, `RegisterUser`). Verb-less accessors are idiomatic where the language
+  favors properties (`order.total`).
 - Exceptions vs. error codes and null avoidance are language-dependent and contextual.
   Match the idiom of the language and the semantics of the operation.
 - Not every third-party integration warrants a wrapper. Reserve adapters for volatile,

@@ -105,6 +105,23 @@ not `add`. Consistency here is what makes the outcome and cost verbs above trust
 Caution: different words are right when the contracts differ. `find_order` and `load_order`
 should not be unified for the sake of uniformity, because the difference carries meaning.
 
+### Nouns for classes, verbs for methods
+
+Classes and objects name things, so they take a noun or noun phrase: `Customer`,
+`InvoiceRepository`, `AddressParser`. Methods name actions, so they take a verb or verb
+phrase: `submit`, `cancel_order`, `is_overdue`. A class named after an action
+(`ProcessPayment`) usually hides a procedure behind an object; a method named after a noun
+(`order.total_calculation()`) hides what it does.
+
+Avoid vague role nouns that name no responsibility: `Manager`, `Processor`, `Data`, `Info`,
+`Helper`, `Utils`. They are a sign that the class collects unrelated behavior, a Single
+Responsibility smell expressed in a name.
+
+Caution: established patterns are legitimate exceptions. A command object in CQRS
+(`PlaceOrder`), a use case class (`RegisterUser`), or a function object in a functional
+codebase is named after its action by design. Accessors in languages whose idiom omits the
+verb (`order.total`, a Kotlin or C# property) are idiomatic, not a smell.
+
 ---
 
 ## Functions
