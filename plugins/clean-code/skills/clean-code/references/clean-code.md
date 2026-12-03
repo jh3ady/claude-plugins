@@ -145,6 +145,21 @@ forms of the same value in one scope (`raw_payload` and `parsed_payload`, `amoun
 and `amount`) need distinct names, and units (`timeout_in_seconds`) are meaning, not type.
 Follow the language's own conventions: the `I` prefix for interfaces is idiomatic in C#.
 
+### Names come from the domain
+
+In business code, names come from the vocabulary domain experts use, not from invented
+technical synonyms. If the business says "policyholder" and "claim", the code says
+`Policyholder` and `Claim`, not `InsuranceUser` and `CaseRecord`. Translating between two
+vocabularies on every conversation and every read is a constant cost, and the translation
+drifts.
+
+Use solution-domain names (`Queue`, `Visitor`, `Cache`) for technical concepts the business
+has no word for, and problem-domain names for everything the business does talk about.
+
+This rule is the naming side of the ubiquitous language from domain-driven design. Building
+and maintaining that language with domain experts, and scoping it to a bounded context, is
+owned by the domain-driven design strategic skill.
+
 ---
 
 ## Functions

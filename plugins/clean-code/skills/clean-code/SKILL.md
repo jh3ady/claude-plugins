@@ -18,6 +18,8 @@ its keep against the actual complexity of the code at hand.
   -> nouns for classes, verbs for methods; a name that names no responsibility signals a class that has none
 - **Type encoding**: names repeat the type (`user_list`, `strName`, Hungarian notation)
   -> name the meaning, not the storage; the type system already carries the type
+- **Domain vocabulary**: code invents technical synonyms for business concepts (`InsuranceUser` for "policyholder")
+  -> use the words domain experts use; keep solution-domain names for purely technical concepts
 - **Functions**: a function mixes concerns, takes flag arguments that split its behavior, or buries its main path under deeply nested conditionals
   -> extract responsibilities so each function does one thing at one abstraction level; use guard clauses (early returns) to flatten entry validation
 - **Comments**: comments restate what the code already says, or dead code accumulates
