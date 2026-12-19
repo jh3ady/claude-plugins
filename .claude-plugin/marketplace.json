@@ -22,6 +22,7 @@
     "screaming-architecture": "jh3ady-screaming-architecture",
     "test-driven-development": "jh3ady-test-driven-development",
     "legacy-code": "jh3ady-legacy-code",
+    "legacy-displacement": "jh3ady-legacy-displacement",
     "refactoring": "jh3ady-refactoring",
     "design-patterns": "jh3ady-design-patterns",
     "testing-strategy": "jh3ady-testing-strategy",
@@ -142,6 +143,13 @@
       "description": "Working effectively with legacy code (Michael Feathers) applied pragmatically, in two skills: the method (legacy code is code without tests, the Legacy Code Change Algorithm, seams and enabling points, characterization tests, reasoning about effects) and the dependency-breaking catalogue (Sprout, Wrap, Extract Interface, Subclass and Override, Parameterize Constructor, Extract and Override Factory, and the rest), with TypeScript specifics. Composable with your own conventions.",
       "category": "development",
       "version": "0.1.1"
+    },
+    {
+      "name": "jh3ady-legacy-displacement",
+      "source": "./plugins/legacy-displacement",
+      "description": "Displacing a legacy system incrementally (Patterns of Legacy Displacement, Cartwright, Horn, Lewis) applied pragmatically, in two skills: the method (outcomes first, the four activities, breaking the problem up, Extract Product Lines, why Feature Parity usually fails) and the technical catalogue (Strangler Fig Application, Event Interception, Legacy Mimic, Transitional Architecture, Revert to Source, Divert the Flow, Critical Aggregator, safe cutover), with TypeScript illustrations. Composable with your own conventions.",
+      "category": "development",
+      "version": "0.1.0"
     },
     {
       "name": "jh3ady-refactoring",
