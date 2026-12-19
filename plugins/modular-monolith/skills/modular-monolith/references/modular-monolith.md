@@ -763,10 +763,15 @@ A well-designed modular monolith with isolated data is the best starting point
 for extraction. Well-bounded modules with schema-per-module isolation are
 natural seams.
 
-The recommended pattern is the Strangler Fig (Newman): intercept calls to old
-functionality, redirect them to the new extracted service, then remove the
-original module from the monolith. Move one or two modules first to validate
-the operational model before committing to a broader decomposition.
+The recommended pattern is the Strangler Fig. It originates with Martin Fowler
+(a 2004 bliki entry, renamed Strangler Fig Application in 2019 and rewritten in
+2024 under the title Strangler Fig), and Sam Newman applies it to extracting
+microservices: intercept calls to old functionality, redirect them to the new
+extracted service, then remove the original module from the monolith. Move one
+or two modules first to validate the operational model before committing to a
+broader decomposition. To displace a whole legacy system rather than extract a
+module, use the `legacy-displacement-patterns` skill (in the
+`jh3ady-legacy-displacement` plugin).
 
 The common mistake is lift-and-shift: extracting a module along the existing
 code boundaries without first ensuring data isolation and boundary cleanliness.
