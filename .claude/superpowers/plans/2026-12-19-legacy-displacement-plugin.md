@@ -21,7 +21,7 @@
 - Draft stubs (never linked, body never used, named only with the intent line from the overview's tables): `build-as-you-mean-to-continue`, `canary-release`, `create-town-plan`, `dark-launching`, `event-storming`, `extract-value-streams`, `identify-business-capabilities`, `incremental-displacement`, `new-co`, `protected-pilot`, `stop-the-world`, `value-stream-map` (URL slugs under `martinfowler.com/articles/patterns-legacy-displacement/`). Canary Release and Dark Launching are sourced from the bliki entries only.
 - TypeScript examples are labelled as illustrations of a mechanism and name the source that describes the mechanism; they never claim to come from the series.
 - No attribution to Claude anywhere. Commits: gitmoji + Conventional Commits, scope `legacy-displacement` (`modular-monolith` in Task 8).
-- Eval runs: `claude plugin eval plugins/legacy-displacement --ablation none --trust-plugin --no-publish --threshold 1.0` (add `--case '<glob>'` for targeted runs). `--ablation none` is required: under the default ablation, `tool_used: Skill` graders are not scored.
+- Eval runs: `claude plugin eval . --eval-dir plugins/legacy-displacement/evals --ablation none --trust-plugin --no-publish --threshold 1.0`, run from the repository root (add `--case '<glob>'` for targeted runs). `--ablation none` is required: under the default ablation, `tool_used: Skill` graders are not scored.
 - Feedback loop: per task, only the em-dash check and the eval cases of that task. Group checks after Task 4 and the final gate in Task 9 go to the `qa-engineer` agent.
 
 ## Review Focus
@@ -55,13 +55,13 @@ Shared by Tasks 1 to 3. A case is a folder under `plugins/legacy-displacement/ev
 max_turns: 4
 runs: 3
 allowed_tools: [Read, Glob, Grep, Skill]
-plugins: ["../legacy-code", "../modular-monolith"]
+plugins: ["../..", "../../../legacy-code", "../../../modular-monolith"]
 ---
 
 <the user request>
 ```
 
-The `plugins:` path form is confirmed by the probe in Task 1, Step 3; if the probe shows another form is needed, use it in every case and record it in this plan.
+Confirmed form (Task 1). `plugins:` entries are resolved relative to the case folder and must stay inside a containment root. When the target is the plugin directory, that root is the plugin itself, so sibling plugins are refused ("outside the containment root"). Run the eval from the repository root with target `.` and `--eval-dir plugins/legacy-displacement/evals`: the root is then the repository, and the case lists the plugin under test (`../..`) and its siblings explicitly. Without the `plugins:` key the siblings are not visible in the run, so their positive graders fail. Results land in `plugins/legacy-displacement/evals/results/` (ignored by Git).
 
 Graders, one file each under `graders/`. Expected skill loaded:
 

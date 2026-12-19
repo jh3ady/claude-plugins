@@ -1,0 +1,22 @@
+{
+  "name": "jh3ady-legacy-displacement",
+  "version": "0.1.0",
+  "description": "Displacing a legacy system incrementally (Patterns of Legacy Displacement, Cartwright, Horn, Lewis) applied pragmatically, in two skills: the method (outcomes first, the four activities, breaking the problem up, Extract Product Lines, why Feature Parity usually fails) and the technical catalogue (Strangler Fig Application, Event Interception, Legacy Mimic, Transitional Architecture, Revert to Source, Divert the Flow, Critical Aggregator, safe cutover), with TypeScript illustrations. Composable with your own conventions.",
+  "author": {
+    "name": "Jean-Denis VIDOT",
+    "url": "https://github.com/jh3ady"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/jh3ady/claude-plugins/tree/main/plugins/legacy-displacement",
+  "keywords": [
+    "legacy-displacement",
+    "legacy-modernization",
+    "strangler-fig",
+    "event-interception",
+    "legacy-mimic",
+    "transitional-architecture",
+    "incremental-migration",
+    "feature-parity",
+    "software-architecture"
+  ]
+}
