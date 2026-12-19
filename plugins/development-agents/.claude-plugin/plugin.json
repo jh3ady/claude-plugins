@@ -1,0 +1,31 @@
+{
+  "name": "jh3ady-development-agents",
+  "version": "0.1.0",
+  "description": "Two subagents for implementation work: a software engineer that works test-first and delivers production-grade code, committed when asked, and a read-only code reviewer, each preloading a core of engineering skills and loading architecture skills on demand. Composable with your own conventions.",
+  "author": {
+    "name": "Jean-Denis VIDOT",
+    "url": "https://github.com/jh3ady"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/jh3ady/claude-plugins/tree/main/plugins/development-agents",
+  "keywords": [
+    "agents",
+    "subagents",
+    "implementation",
+    "code-review",
+    "tdd",
+    "workflow"
+  ],
+  "dependencies": [
+    "jh3ady-clean-code",
+    "jh3ady-commit-conventions",
+    "jh3ady-pragmatism",
+    "jh3ady-refactoring",
+    "jh3ady-secure-coding",
+    "jh3ady-simple-design",
+    "jh3ady-simplicity-principles",
+    "jh3ady-solid-principles",
+    "jh3ady-test-driven-development",
+    "jh3ady-testing-strategy"
+  ]
+}
