@@ -198,6 +198,13 @@
       "description": "Pragmatism as the arbiter above every other principle: size the design, architecture, abstraction, process, and technology of a piece of work to its expected lifespan, scale, and reversibility; count the cost of build, carry, delay, and repair; prefer boring, known-failure-mode technology; treat quality as a requirement negotiated with users rather than a developer's private ideal; and never mistake pragmatism for sloppiness (broken windows, tactical tornado). Drawn from The Pragmatic Programmer, A Philosophy of Software Design, Software Engineering at Google, Tidy First?, Choose Boring Technology, and Worse is Better. Defines what every sibling plugin means by 'applied pragmatically'. Composable with your own conventions.",
       "category": "development",
       "version": "0.1.0"
+    },
+    {
+      "name": "jh3ady-development-agents",
+      "source": "./plugins/development-agents",
+      "description": "Two subagents for implementation work: a software engineer that works test-first and delivers production-grade code, committed when asked, and a read-only code reviewer, each preloading a core of engineering skills and loading architecture skills on demand. Composable with your own conventions.",
+      "category": "development",
+      "version": "0.1.0"
     }
   ]
 }

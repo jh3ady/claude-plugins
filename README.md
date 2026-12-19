@@ -54,6 +54,7 @@ You can also declare the marketplace in your `settings.json`:
 | [`jh3ady-repository-conventions`](plugins/repository-conventions) | The standard files of a well-kept repository: README structure and tone, license, contributing guide, community health files (`.github/`), and AI agent instruction files (AGENTS.md, CLAUDE.md), following the majority conventions of popular repositories while deferring to maintainer style. |
 | [`jh3ady-impeccable-paper`](plugins/impeccable-paper) | The Impeccable design craft adapted to Paper (paper.design): design-director quality standards, visual-world commitment, critique with heuristic scoring, refinement playbooks, design token extraction, and review-comment workflows, driven through the Paper MCP server on the canvas instead of code. |
 | [`jh3ady-pragmatism`](plugins/pragmatism) | Pragmatism as the arbiter above every other principle: size design, architecture, abstraction, and technology to expected lifespan, scale, and reversibility, count the cost of build, carry, delay, and repair, prefer boring technology, treat quality as a negotiated requirement, and never mistake pragmatism for sloppiness; defines what every sibling plugin means by "applied pragmatically". |
+| [`jh3ady-development-agents`](plugins/development-agents) | Two subagents for implementation work: a software engineer that works test-first and delivers production-grade code, committed when asked, and a read-only code reviewer, each preloading a core of engineering skills and loading architecture skills on demand. |
 
 ## Contributing
 
