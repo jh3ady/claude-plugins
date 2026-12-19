@@ -1,7 +1,7 @@
 # Development agents plugin: design
 
 - Date: 2026-12-19
-- Status: approved (design and spec)
+- Status: approved (design and spec), implemented
 - Author: Jean-Denis VIDOT
 
 ## Context and goal
