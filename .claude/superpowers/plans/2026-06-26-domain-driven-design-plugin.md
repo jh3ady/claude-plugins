@@ -392,7 +392,7 @@ Expected: `OK`
 
 - [ ] **Step 5: Final review and spec sign-off**
 
-Re-read the spec `docs/superpowers/specs/2026-06-26-domain-driven-design-plugin-design.md` and confirm every success criterion is met: one plugin, two lean skills, depth in references, sourced and reviewed content, pragmatism and composability framing, adjacent patterns referenced, event storming/CQRS/event sourcing flagged as future, registered in marketplace and enabled in settings.
+Re-read the spec `.claude/superpowers/specs/2026-06-26-domain-driven-design-plugin-design.md` and confirm every success criterion is met: one plugin, two lean skills, depth in references, sourced and reviewed content, pragmatism and composability framing, adjacent patterns referenced, event storming/CQRS/event sourcing flagged as future, registered in marketplace and enabled in settings.
 
 - [ ] **Step 6: Note for the user**
 

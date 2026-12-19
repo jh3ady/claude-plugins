@@ -848,13 +848,13 @@ git commit -m "✨ feat(markdown-conventions): wire the PostToolUse hook and cov
 ### Task 6: Mark the spec implemented
 
 **Files:**
-- Modify: `docs/superpowers/specs/2026-07-06-markdown-conventions-plugin-design.md:3`
+- Modify: `.claude/superpowers/specs/2026-07-06-markdown-conventions-plugin-design.md:3`
 
 **Interfaces:** none.
 
 - [ ] **Step 1: Update the spec status**
 
-In `docs/superpowers/specs/2026-07-06-markdown-conventions-plugin-design.md`, change the status line from:
+In `.claude/superpowers/specs/2026-07-06-markdown-conventions-plugin-design.md`, change the status line from:
 
 ```
 - Status: draft (design and spec authored under delegation, pending user review)
@@ -867,7 +867,7 @@ to:
 - [ ] **Step 2: Commit**
 
 ```bash
-git add docs/superpowers/specs/2026-07-06-markdown-conventions-plugin-design.md
+git add .claude/superpowers/specs/2026-07-06-markdown-conventions-plugin-design.md
 git commit -m "📝 docs(markdown-conventions): mark the spec implemented"
 ```
 

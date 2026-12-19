@@ -487,7 +487,7 @@ Expected: `OK`
 
 - [ ] **Step 5: Final review and spec sign-off**
 
-Re-read the spec `docs/superpowers/specs/2026-06-29-legacy-code-plugin-design.md` and confirm every success criterion is met: one plugin, two lean skills, depth in references, the dependency-breaking catalogue complete and actionable (every TypeScript-relevant technique applicable from the references alone; non-applicable techniques named), content grounded in Feathers and reviewed, pragmatism and composability framing, adjacent plugins referenced rather than absorbed, the two descriptions triggering precisely without overlap, registered in marketplace and enabled in settings.
+Re-read the spec `.claude/superpowers/specs/2026-06-29-legacy-code-plugin-design.md` and confirm every success criterion is met: one plugin, two lean skills, depth in references, the dependency-breaking catalogue complete and actionable (every TypeScript-relevant technique applicable from the references alone; non-applicable techniques named), content grounded in Feathers and reviewed, pragmatism and composability framing, adjacent plugins referenced rather than absorbed, the two descriptions triggering precisely without overlap, registered in marketplace and enabled in settings.
 
 - [ ] **Step 6: Note for the user**
 

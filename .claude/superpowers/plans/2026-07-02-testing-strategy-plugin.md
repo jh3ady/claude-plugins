@@ -450,10 +450,10 @@ git commit -m "🎨 style(testing-strategy): apply validation and review fixes" 
 
 - [ ] **Step 6: Update the spec status and finish the branch**
 
-Set the spec status line to `approved (design and spec), implemented` in `docs/superpowers/specs/2026-07-02-testing-strategy-plugin-design.md`, commit, then use `superpowers:finishing-a-development-branch` to decide how to integrate `feat/testing-strategy-plugin`.
+Set the spec status line to `approved (design and spec), implemented` in `.claude/superpowers/specs/2026-07-02-testing-strategy-plugin-design.md`, commit, then use `superpowers:finishing-a-development-branch` to decide how to integrate `feat/testing-strategy-plugin`.
 
 ```bash
-git add docs/superpowers/specs/2026-07-02-testing-strategy-plugin-design.md
+git add .claude/superpowers/specs/2026-07-02-testing-strategy-plugin-design.md
 git commit -m "📝 docs(testing-strategy): mark the spec implemented"
 ```
 

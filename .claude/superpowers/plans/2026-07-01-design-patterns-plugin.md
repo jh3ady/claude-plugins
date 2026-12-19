@@ -443,7 +443,7 @@ Expected: `OK`
 
 - [ ] **Step 5: Final review and spec sign-off**
 
-Re-read the spec `docs/superpowers/specs/2026-07-01-design-patterns-plugin-design.md` and confirm every success criterion is met: one plugin with one judgment-first skill; lean SKILL.md with depth in four references; the 23 Gang of Four patterns plus the four modern idioms present and actionable in TypeScript from the references alone; ownership by level of abstraction respected (generic mechanism here, specialised application referenced out, no duplication); Repository, DI, and PoEAA flagged out of scope; the extensibility nuance explicit; content reviewed for accuracy; the description triggers precisely without cannibalising the architecture plugins; registered in the marketplace and enabled in settings.
+Re-read the spec `.claude/superpowers/specs/2026-07-01-design-patterns-plugin-design.md` and confirm every success criterion is met: one plugin with one judgment-first skill; lean SKILL.md with depth in four references; the 23 Gang of Four patterns plus the four modern idioms present and actionable in TypeScript from the references alone; ownership by level of abstraction respected (generic mechanism here, specialised application referenced out, no duplication); Repository, DI, and PoEAA flagged out of scope; the extensibility nuance explicit; content reviewed for accuracy; the description triggers precisely without cannibalising the architecture plugins; registered in the marketplace and enabled in settings.
 
 - [ ] **Step 6: Note for the user**
 
