@@ -108,7 +108,7 @@ Each agent therefore has two tiers:
 | `jh3ady-solid-principles:solid-principles` | yes | yes |
 | `jh3ady-secure-coding:secure-coding` | yes | yes |
 | `jh3ady-commit-conventions:commit-conventions` | yes | no |
-| `jh3ady-refactoring:code-smells` | no | yes |
+| `jh3ady-refactoring:code-smells` | yes | yes |
 
 Rationale:
 
@@ -119,6 +119,9 @@ Rationale:
   not to write them.
 - The implementer commits, so it preloads the commit conventions; the
   reviewer never commits.
+- `code-smells` is in both cores: the implementer needs it to spot smells
+  in the refactor step of every TDD cycle, not only on refactoring tasks;
+  the refactoring method and catalog stay on demand.
 - `review-conventions` (Conventional Comments) is on demand for the
   reviewer, not preloaded: superpowers reviewers return verdicts in the
   format their brief prescribes, and Conventional Comments only apply

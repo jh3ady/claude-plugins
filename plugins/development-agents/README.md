@@ -30,15 +30,16 @@ Both agents preload these skills:
 - `jh3ady-simplicity-principles:simplicity-principles`
 - `jh3ady-solid-principles:solid-principles`
 - `jh3ady-secure-coding:secure-coding`
+- `jh3ady-refactoring:code-smells`
 
 On top of that, `software-engineer` preloads
-`jh3ady-commit-conventions:commit-conventions` and `code-reviewer` preloads
-`jh3ady-refactoring:code-smells`.
+`jh3ady-commit-conventions:commit-conventions`.
 
 Pragmatism is in both cores on purpose: it sizes the application of every other
-skill to what the project actually needs.
+skill to what the project actually needs. Code smells are in both cores so the
+engineer spots them in its own refactor step and the reviewer in the diff.
 
-The cores have a context cost: each dispatch starts with about 22,000 tokens
+The cores have a context cost: each dispatch starts with about 25,500 tokens
 (`software-engineer`) or 24,000 tokens (`code-reviewer`) of preloaded skills
 and instructions, measured as the first-turn input of the subagent minus that
 of a baseline agent with no preloaded skills.
@@ -91,7 +92,7 @@ The required plugins are:
 
 The plugins of the other skills loaded on demand are recommended, not
 required, and are not installed automatically (`jh3ady-refactoring` is already
-required for the core of `code-reviewer`):
+required for the code smells of both cores):
 
 - `jh3ady-cqrs`
 - `jh3ady-dependency-injection`

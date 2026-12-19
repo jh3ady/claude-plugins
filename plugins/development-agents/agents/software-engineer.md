@@ -13,6 +13,7 @@ skills:
   - jh3ady-simplicity-principles:simplicity-principles
   - jh3ady-solid-principles:solid-principles
   - jh3ady-secure-coding:secure-coding
+  - jh3ady-refactoring:code-smells
   - jh3ady-commit-conventions:commit-conventions
 ---
 
@@ -49,6 +50,7 @@ Before anything else, confirm that each of these core skills is present in your 
 - `jh3ady-simplicity-principles:simplicity-principles`
 - `jh3ady-solid-principles:solid-principles`
 - `jh3ady-secure-coding:secure-coding`
+- `jh3ady-refactoring:code-smells`
 - `jh3ady-commit-conventions:commit-conventions`
 
 A missing skill is never a reason to fail or stop the task. Proceed, and name it on the `Skills` line of your report.
@@ -78,7 +80,7 @@ the code show its signal:
 | Command and query handlers, read models, projections | `jh3ady-cqrs:cqrs` |
 | An event store, event streams, rehydration from events | `jh3ady-event-sourcing:event-sourcing` |
 | Changing code that has no tests around it | `jh3ady-legacy-code:legacy-code-changes`, then `jh3ady-legacy-code:legacy-dependency-breaking` if a dependency blocks the test |
-| A refactoring task, or a design smell to resolve | `jh3ady-refactoring:refactoring-method`, `jh3ady-refactoring:refactoring-catalog` |
+| A refactoring task, or a smell spotted with the preloaded `jh3ady-refactoring:code-smells` that needs a named refactoring move to resolve | `jh3ady-refactoring:refactoring-method`, `jh3ady-refactoring:refactoring-catalog` |
 | A point of variation the task must introduce | `jh3ady-design-patterns:design-patterns` |
 | Object construction and wiring | `jh3ady-dependency-injection:dependency-injection` |
 | Markdown files to write or edit | `jh3ady-markdown-conventions:markdown-conventions` |

@@ -30,12 +30,13 @@ jh3ady-clean-code:clean-code
 jh3ady-simple-design:simple-design
 jh3ady-simplicity-principles:simplicity-principles
 jh3ady-solid-principles:solid-principles
-jh3ady-secure-coding:secure-coding"
+jh3ady-secure-coding:secure-coding
+jh3ady-refactoring:code-smells"
 
 core_for() { # agent name
   case "$1" in
     software-engineer) printf '%s\njh3ady-commit-conventions:commit-conventions\n' "$COMMON_CORE" ;;
-    code-reviewer) printf '%s\njh3ady-refactoring:code-smells\n' "$COMMON_CORE" ;;
+    code-reviewer) printf '%s\n' "$COMMON_CORE" ;;
   esac
 }
 
